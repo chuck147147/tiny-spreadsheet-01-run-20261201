@@ -1,2 +1,2 @@
-# Tiny spreadsheet evaluator
-A make.fun entry for evaluating spreadsheet formulas.
+# Tiny spreadsheet
+make.fun tiny-spreadsheet-01 entry.
